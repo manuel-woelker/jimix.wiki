@@ -7,6 +7,7 @@ Welcome to the jimix wiki!
 * Samples
 * vert.x adapter
 * Selenium UI Tests
+* Operations
 
 # Done
 
