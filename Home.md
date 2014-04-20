@@ -5,7 +5,9 @@ Welcome to the jimix wiki!
 * deploy to sonatype oss
 * Docs: Howto
 * Samples
+* dropwizard adapter
 * vert.x adapter
+* play framework adapter
 * Selenium UI Tests
 * Operations
 
